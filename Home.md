@@ -1,1 +1,2 @@
-# Welcome to the project1-text-analytics wiki!
+# Secciones
+1. [Documentación del proceso de aprendizaje](./"Documentación del proceso de aprendizaje")
