@@ -1,7 +1,7 @@
 # Integrantes
 
 - Javier Barrera - 202214779
-- Julian Rolo - 202215839
+- Julian Rolon - 202215839
 - Camilo Reyes - 202116752
 
 # Secciones
